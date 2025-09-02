@@ -1,0 +1,41 @@
+/* 
+if you uncomment the code below, the h1 will be red because !important overrides other styles
+
+h1 {
+  color: red !important;
+}
+
+h1 {
+  color: green;
+}
+*/
+
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+.marketing-text {
+  color: purple;
+  font-size: 40px;
+}
+
+.big-text {
+  font-size: 70px;
+  color: black;
+}
+
+.content-container {
+  border: 10px solid green;
+  border-left: 20px solid green;
+  border-right: 20px solid green;
+  /* padding: 40px; This style sets 40px padding on all sides */
+  /* padding: 20px 40px; This style sets 20px padding on top and bottom, and 40px padding on left and right */
+  padding: 10px 20px 30px 40px; /* This style sets padding in clockwise order: top, right, bottom, left */
+  margin-bottom: 10px;
+}
+
+#special {
+  color: pink;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
